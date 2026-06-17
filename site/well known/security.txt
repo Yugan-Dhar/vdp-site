@@ -1,0 +1,6 @@
+Contact: mailto:security@company.com
+Encryption: https://company.com/pgp-key.asc
+Policy: https://company.com/vdp/
+Preferred-Languages: en
+Canonical: https://company.com/.well-known/security.txt
+Expires: 2027-01-01T00:00:00Z

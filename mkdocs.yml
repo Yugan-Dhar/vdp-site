@@ -1,0 +1,15 @@
+site_name: Product Security Portal
+
+theme:
+  name: material
+markdown_extensions:
+  - tables
+
+nav:
+  - Home: index.md
+  - Vulnerability Disclosure Policy: vdp.md
+  - Security Contact: contact.md
+  - Security Advisories:
+      - Overview: advisories/index.md
+      - SA-2026-001: advisories/sa-2026-001.md
+      - SA-2026-002: advisories/sa-2026-002.md
